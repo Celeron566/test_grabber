@@ -1,0 +1,1 @@
+- {name: 'JMS-276814@c33s4.jamjams.net:12873', server: c36s4.portablesubmarines.com, port: 12873, type: vmess, uuid: f7a608b5-f8d5-44a6-879d-970a171b6569, alterId: 0, cipher: auto, tls: false, skip-cert-verify: false}
